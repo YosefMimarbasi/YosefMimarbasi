@@ -18,7 +18,7 @@ ece @ cornell / bridges scholar / interested in the software-hardware intersecti
 - **[spectre](https://github.com/cx18121/spectre)** - Built a live multiplayer fighting game that turns physical movement into gameplay using just a phone camera. Used real-time pose estimation to translate punches and movement into a 1v1 fighting game, with a Python game server, live multiplayer networking, and a shared spectator interface. *Python · FastAPI · MediaPipe · React · PixiJS · WebSockets · Claude API*
 
 <p align="right">
-  <img src="./img.png" width="220" alt="some spider lillies" />
+  <img src="./img.png" width="900" alt="some spider lillies" />
 </p>
 
 <br/>

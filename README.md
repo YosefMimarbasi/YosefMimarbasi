@@ -7,7 +7,7 @@ ece @ cornell / bridges scholar / interested in the software-hardware intersecti
 
 ## Things I've built
 
-- **[Handheld Radar Heartbeat Sensor](https://github.com/YosefMimarbasi/heartbeat-scanner)** - Built a handheld 24 GHz radar system that tracks up to 3 people by range and bearing on an ESP32-S3. Integrated two radar sensors through UART and I2C, wrote resynchronizing binary frame parsers in C, and verified reliability with 13,000+ unit-test checks and 5,000 fuzzed input frames. *C · ESP32-S3 · UART · I2C · LVGL*
+- **[Handheld Radar Heartbeat Sensor](https://github.com/YosefMimarbasi/heartbeat-scanner)** - Built a handheld 24 GHz radar system that tracks up to 3 people by range and bearing on an ESP32-S3. Integrated two radar sensors through UART and I2C, wrote resynchronizing binary frame parsers in C, and verified reliability with 13,000+ unit-test checks and 5,000 fuzzed input frames. ([virtual demo](https://yosef.click/heartbeat-demo/)) *C · ESP32-S3 · UART · I2C · LVGL*
 
 - **[yOS: Real-Time Operating System](https://github.com/YosefMimarbasi/yOS)** - Built a preemptive real-time operating system for the Raspberry Pi Pico. Implemented SysTick interrupts, SVC system calls, PendSV context switching, Rate Monotonic and round-robin scheduling, software-managed virtual memory, a custom heap allocator, and an interrupt-driven UART shell. *C · ARM Assembly · RP2040*
 

@@ -20,7 +20,7 @@ ece @ cornell / bridges scholar / interested in the software-hardware intersecti
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./butterfly.png" />
-    <img src="./butterfly-light.png" width="300" alt="an ink butterfly drawn in fine branching lines" />
+    <img src="./butterfly-light.png" width="420" alt="an ink butterfly drawn in fine branching lines" />
   </picture>
 </p>
 
